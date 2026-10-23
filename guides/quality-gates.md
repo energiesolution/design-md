@@ -1,0 +1,2 @@
+# Quality gates / Controlli di qualità
+Check official logo variant, clear space and typography; IT/EN complete localization, 390/768/1440px responsive screenshots; contrast, keyboard, 200% zoom, reduced motion; honest loading/error/empty states; campaign-specific layout independence; SEO language metadata; consent-aware GTM/GA4/Meta; no PII in analytics; approved image rights and low impact on Core Web Vitals. No release without browser review and brand-owner approval.
