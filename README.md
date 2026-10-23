@@ -10,10 +10,10 @@
 
 | | Italiano | English |
 |---|---|---|
-| Brand / Marchio | [Fondamenti](docs/it/fondamenti-marchio.md) | [Brand foundations](docs/en/brand-foundations.md) |
-| UI / Componenti | [Componenti](docs/it/componenti.md) | [Components](docs/en/components.md) |
-| Esperienze / Experiences | [Studio, siti e campagne](docs/it/esperienze.md) | [Studio, sites and campaigns](docs/en/experiences.md) |
-| Voce / Copy | [Contenuti e tono](docs/it/contenuti-e-tono.md) | [Content and voice](docs/en/content-and-voice.md) |
+| Brand / Marchio | [Fondamenti](DESIGN.md) | [Brand foundations](DESIGN.md) |
+| UI / Componenti | [Componenti](docs/it/voce-e-componenti.md) | [Components](docs/en/voice-and-components.md) |
+| Esperienze / Experiences | [Studio, siti e campagne](docs/it/adozione.md) | [Studio, sites and campaigns](docs/en/adoption.md) |
+| Voce / Copy | [Contenuti e tono](docs/it/voce-e-componenti.md) | [Content and voice](docs/en/voice-and-components.md) |
 | Implementazione / Adoption | [Guida](docs/it/adozione.md) | [Guide](docs/en/adoption.md) |
 
 **Canonical machine-readable foundations:** [tokens/brand.tokens.json](tokens/brand.tokens.json), [tokens/themes.json](tokens/themes.json), [styles/energie.css](styles/energie.css), [locales](locales/).
