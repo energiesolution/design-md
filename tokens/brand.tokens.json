@@ -1,0 +1,42 @@
+{
+  "name": "ENERGIE",
+  "version": "0.1",
+  "source": "ENERGIE Brand Guidelines 2024",
+  "colors": {
+    "forest": "#1C291E",
+    "gold": "#E8C100",
+    "olive": "#354137",
+    "mist": "#E9EAE9",
+    "clay": "#934C28",
+    "black": "#000000"
+  },
+  "derived": {
+    "white": "#FFFFFF",
+    "paper": "#F5F6F2",
+    "line": "#DFE5DD"
+  },
+  "fonts": {
+    "heading": "DM Sans",
+    "body": "Roboto"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    80
+  ],
+  "radii": [
+    8,
+    14,
+    20
+  ],
+  "breakpoints": [
+    390,
+    768,
+    1440
+  ]
+}
