@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const read=(p)=>fs.readFileSync(new URL('../'+p, import.meta.url),'utf8');
+const tokens=JSON.parse(read('tokens/brand.tokens.json'));
+const themes=JSON.parse(read('tokens/themes.json'));
+const it=JSON.parse(read('locales/it.json'));
+const en=JSON.parse(read('locales/en.json'));
+assert.equal(tokens.colors.forest,'#1C291E');
+assert.equal(tokens.colors.gold,'#E8C100');
+assert.equal(tokens.fonts.heading,'DM Sans');
+assert.equal(tokens.fonts.body,'Roboto');
+assert.deepEqual(Object.keys(it).sort(),Object.keys(en).sort());
+assert.equal(themes.campaignDefault.overridesAllowed,true);
+const svg=read('assets/logos/energie-logo-gold.svg');
+assert.match(svg,/#eebf00/i); // Preserved company asset, pending brand-owner variant approval
+const css=read('styles/energie.css');
+assert.match(css,/energie-ui/);
+assert.match(css,/prefers-reduced-motion/);
+const preview=read('previews/index.html');
+for(const value of ['studio','corporate','campaign','lang=','Equilibrio','Natural balance'])assert.ok(preview.includes(value),value);
+console.log('ENERGIE design system structural checks passed (not browser or visual QA).');
