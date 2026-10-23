@@ -1,0 +1,22 @@
+{
+  "studio": {
+    "sidebar": "#1C291E",
+    "background": "#F5F6F2",
+    "surface": "#FFFFFF",
+    "accent": "#E8C100",
+    "text": "#1C291E"
+  },
+  "corporate": {
+    "background": "#FFFFFF",
+    "hero": "#1C291E",
+    "accent": "#E8C100",
+    "text": "#1C291E"
+  },
+  "campaignDefault": {
+    "background": "#FFFFFF",
+    "darkSection": "#1C291E",
+    "accent": "#E8C100",
+    "text": "#1C291E",
+    "overridesAllowed": true
+  }
+}
