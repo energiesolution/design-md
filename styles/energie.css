@@ -1,0 +1,9 @@
+:where(.energie-ui,.energie-campaign){--e-forest:#1C291E;--e-gold:#E8C100;--e-olive:#354137;--e-mist:#E9EAE9;--e-clay:#934C28;--e-paper:#F5F6F2;--e-line:#DFE5DD;--e-heading:"DM Sans",Arial,sans-serif;--e-body:"Roboto",Arial,sans-serif;font-family:var(--e-body);color:var(--e-forest);line-height:1.55}
+:where(.energie-ui,.energie-campaign) *{box-sizing:border-box}
+:where(.energie-ui,.energie-campaign) :focus-visible{outline:3px solid var(--e-gold);outline-offset:3px}
+:where(.energie-ui,.energie-campaign) .e-heading{font-family:var(--e-heading);font-weight:700;line-height:1.1}
+:where(.energie-ui,.energie-campaign) .e-button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid transparent;border-radius:8px;background:var(--e-gold);color:var(--e-forest);font:700 14px var(--e-heading);text-decoration:none;cursor:pointer}
+:where(.energie-ui,.energie-campaign) .e-card{padding:24px;background:white;border:1px solid var(--e-line);border-radius:14px}
+:where(.energie-ui,.energie-campaign) .e-input{min-height:44px;width:100%;border:1px solid #9DAA9E;border-radius:8px;padding:10px 12px;font:inherit}
+:where(.energie-ui,.energie-campaign) .e-dark{background:var(--e-forest);color:white}
+@media(prefers-reduced-motion:reduce){:where(.energie-ui,.energie-campaign) *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
