@@ -1,0 +1,17 @@
+{
+  "locale": "it",
+  "dashboard": "Panoramica",
+  "campaigns": "Campagne",
+  "leads": "Contatti",
+  "analytics": "Analisi",
+  "integrations": "Integrazioni",
+  "newCampaign": "Nuova campagna",
+  "consultation": "Richiedi una consulenza",
+  "learnMore": "Scopri di più",
+  "noData": "Nessun dato disponibile",
+  "name": "Nome",
+  "email": "Email",
+  "phone": "Telefono",
+  "send": "Invia richiesta",
+  "preview": "Anteprima concettuale — dati dimostrativi"
+}
